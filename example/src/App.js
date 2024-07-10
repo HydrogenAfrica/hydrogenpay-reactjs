@@ -12,7 +12,7 @@ function App() {
     currency: "NGN", // REQUIRED
     frequency: 1, // OPTIONAL
     isRecurring: false, // OPTIONAL
-    autoStart: false, // OPTIONAL
+    endDate: "2025-10-02",// OPTIONAL but (REQUIRED when isRecurring: true)
     mode: "TEST", //REQUIRED
   };
 
@@ -36,12 +36,12 @@ function App() {
 
   return (
     <div className="App">
-      <PayButton />
-      {/* <HydrogenPaymentButton
+      {/* <PayButton /> */}
+      <HydrogenPaymentButton
         text="Payment"
         className="text-primary"
         options={{ ...options, onSuccess, onClose }}
-      /> */}
+      />
     </div>
   );
 }
