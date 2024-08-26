@@ -7,13 +7,12 @@ function App() {
     email: "test@mail.com", // REQUIRED
     customerName: "John Doe", // REQUIRED
     meta: "ewr34we4w", // OPTIONAL
-    token: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", // REQUIRED
+    apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", // REQUIRED
     description: "Test description", // OPTIONAL
     currency: "NGN", // REQUIRED
     frequency: 1, // OPTIONAL
     isRecurring: false, // OPTIONAL
     endDate: "2025-10-02",// OPTIONAL but (REQUIRED when isRecurring: true)
-    mode: "TEST", //REQUIRED
   };
 
   const onClose = (close) => {
