@@ -41,7 +41,7 @@ function App() {
     email: "test@mail.com", // REQUIRED
     customerName: "John Doe", // REQUIRED
     meta: "ewr34we4w", // OPTIONAL
-    apiKey: "PK_TEST_XXXXXXXXXXXXXXX", // REQUIRED
+    apiKey: "PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", // REQUIRED
     description: "Test description", // OPTIONAL
     currency: "NGN", // REQUIRED
     frequency: 1, // OPTIONAL
@@ -93,7 +93,7 @@ function App() {
     email: "test@mail.com", // REQUIRED
     customerName: "John Doe", // REQUIRED
     meta: "ewr34we4w", // OPTIONAL
-    apiKey: "PK_TEST_XXXXXXXXXXXXXXX", // REQUIRED
+    apiKey: "PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", // REQUIRED
     description: "Test description", // OPTIONAL
     currency: "NGN", // REQUIRED
     frequency: 1, // OPTIONAL
